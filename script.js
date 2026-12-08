@@ -186,9 +186,9 @@
         <div class="card-img">
           <img src="${img(s.img, 600, 450)}" srcset="${srcset(s.img, [400, 600, 900], 0.75)}" sizes="(max-width:760px) 100vw, (max-width:1080px) 50vw, 25vw" alt="${esc(L(s.title))}" loading="lazy" width="600" height="450">
           ${s.flag ? `<span class="card-flag">${esc(L(s.flag))}</span>` : ""}
-          <span class="card-badge${s.flag ? " gold" : ""}">${icon(s.icon)}</span>
         </div>
         <div class="card-body">
+          <span class="card-badge${s.flag ? " gold" : ""}">${icon(s.icon)}</span>
           <h3>${esc(L(s.title))}</h3>
           <p>${esc(L(s.short))}</p>
           <button class="link-btn" type="button" data-svc="${s.id}">${esc(t("svc.details"))} ${icon("arrow")}</button>
